@@ -1,8 +1,8 @@
-## 4.3.0-rc.1
+## 4.3.0
 
-- 4.3.0 정식 배포 전 실제 앱 호환성을 확인하기 위한 RC입니다.
-  Flutter 3.19 / Dart 3.3 이상이 필요하며, 커스텀 플랫폼의 `setPage` 재정의와
-  Web 콜백 대기·실패 처리는 README의 Upgrade Notes를 확인하세요.
+- `4.3.0-rc.1`의 기능과 수정 사항을 정식 배포합니다.
+  커스텀 플랫폼의 `setPage` 재정의와 Web 콜백 대기·실패 처리는
+  README의 Upgrade Notes를 확인하세요.
 
 - Add `bootWithStatus()` returning detailed `ChannelTalkBootStatus` results
 - `boot`, `bootWithStatus`, `bootForWeb`에 `customAttributes`를 추가했습니다.

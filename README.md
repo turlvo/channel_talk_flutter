@@ -4,14 +4,13 @@
 # channel_talk_flutter
 Channel Talk Android·iOS·Web SDK를 연결하는 비공식 Flutter 플러그인입니다.<br><br>
 
-## RC 버전 설치
+## 설치
 
-`4.3.0-rc.1`은 SDK 호환성 변경을 실제 앱에서 확인하기 위한 사전 배포 버전입니다.
-테스트할 앱의 `pubspec.yaml`에서 버전을 명시하세요.
+앱의 `pubspec.yaml`에 다음 의존성을 추가하세요.
 
 ```yaml
 dependencies:
-  channel_talk_flutter: 4.3.0-rc.1
+  channel_talk_flutter: ^4.3.0
 ```
 
 설정 후 `flutter pub get`을 실행합니다. 필요한 환경 변경은 **Upgrade Notes**,

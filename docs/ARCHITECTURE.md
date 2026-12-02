@@ -357,7 +357,7 @@ iOS 푸시 메서드는 호스트가 전달한 content를 SDK에 넘기는 래�
 
 | 대상 | 현재 값 | 기준 파일 |
 | --- | --- | --- |
-| 패키지 | 4.3.0-rc.1 | 루트 `pubspec.yaml` |
+| 패키지 | 4.3.0 | 루트 `pubspec.yaml` |
 | 최소 Dart / Flutter | 3.3.0 / 3.19.0 | 루트 `pubspec.yaml` |
 | 개발 Flutter 표기 | 3.19.6 | 루트·예제 `.flutter-version` |
 | Android Channel.io / Firebase Messaging | 13.5.0 / 20.1.0 | `android/build.gradle` |
@@ -366,7 +366,7 @@ iOS 푸시 메서드는 호스트가 전달한 content를 SDK에 넘기는 래�
 | 예제 Android AGP / wrapper | 8.1.0 / 8.10.2 | `example/android/` Gradle 설정 |
 | 예제 Kotlin / Java target | 1.8.10 / 1.8 | 예제 build.gradle / app build.gradle |
 | iOS ChannelIOSDK / 최소 iOS | 13.3.0 / 15.0 | iOS podspec·Package.swift 모두 동일 |
-| iOS pod 버전 / Swift | 4.3.0-rc.1 / 5.0 | iOS podspec |
+| iOS pod 버전 / Swift | 4.3.0 / 5.0 | iOS podspec |
 | iOS SPM Swift tools | 5.9 | `ios/channel_talk_flutter/Package.swift` |
 | macOS pod 버전 / 최소 OS | 0.0.1 / 10.11 | macOS 템플릿 podspec |
 
