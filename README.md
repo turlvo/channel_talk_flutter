@@ -38,7 +38,7 @@ TO-BE
 ## Compatibility
 
 - Flutter 3.19 / Dart 3.3 or later is required by the Web JS interop implementation.
-- Bundled SDKs: Android 13.5.0 and iOS 13.3.0 (실제 SDK 연결 확인: 2026-09-29).
+- Bundled SDKs: Android 13.5.0 and iOS 13.4.0 (SPM) or 13.3.0 (CocoaPods).
 - Channel Talk APIs are implemented for Android, iOS, and Web. The registered
   macOS plugin is a placeholder and does not implement those APIs.
 - iOS 15.0 or later is required.
@@ -283,7 +283,8 @@ Update info.plist.
 
 #### Native dependencies
 
-Both integrations currently use ChannelIOSDK 13.3.0.
+Swift Package Manager uses ChannelIOSDK 13.4.0 with the renewed signing certificate.
+CocoaPods uses ChannelIOSDK 13.3.0.
 
 The plugin installs `ChannelIOSDK` automatically through Swift Package Manager (SPM) or CocoaPods.
 Remove any explicit `pod 'ChannelIOSDK', ...` entry from `ios/Podfile` when upgrading.

@@ -365,7 +365,7 @@ iOS 푸시 메서드는 호스트가 전달한 content를 SDK에 넘기는 래�
 | Android 라이브러리 AGP / wrapper | 8.1.1 / 8.1 | `android/` Gradle 설정 |
 | 예제 Android AGP / wrapper | 8.1.0 / 8.10.2 | `example/android/` Gradle 설정 |
 | 예제 Kotlin / Java target | 1.8.10 / 1.8 | 예제 build.gradle / app build.gradle |
-| iOS ChannelIOSDK / 최소 iOS | 13.3.0 / 15.0 | iOS podspec·Package.swift 모두 동일 |
+| iOS ChannelIOSDK / 최소 iOS | SPM 13.4.0, CocoaPods 13.3.0 / 15.0 | iOS Package.swift·podspec |
 | iOS pod 버전 / Swift | 4.3.0 / 5.0 | iOS podspec |
 | iOS SPM Swift tools | 5.9 | `ios/channel_talk_flutter/Package.swift` |
 | macOS pod 버전 / 최소 OS | 0.0.1 / 10.11 | macOS 템플릿 podspec |
@@ -377,9 +377,8 @@ release 서명은 debug 설정이므로 예제 빌드를 배포용 설정으로 
 
 Android는 `io.channel` 그룹에 한정한 Maven 저장소를 Gradle에 추가한다.
 호스트가 저장소를 중앙 관리하면 그 설정도 맞아야 한다.
-iOS SDK 버전은 podspec과 Package.swift에 각각 13.3.0으로 고정되어 있다.
-예제 Podfile은 Flutter의 pod 설치 경로를 사용한다. CocoaPods·SPM 모두 같은 소스와
-privacy manifest를 사용하므로 의존성 변경 시 두 선언을 함께 갱신한다.
+iOS SDK는 Swift Package Manager에서 13.4.0, CocoaPods에서 13.3.0을 사용한다.
+예제 Podfile은 Flutter의 pod 설치 경로를 사용한다. 두 경로는 같은 Swift 소스와 privacy manifest를 사용한다.
 라이브러리 폴더와 실행용 예제 호스트의 Gradle 설정은 별개이므로 함께 확인한다.
 
 ## 10. 유지보수 시 함께 바꿀 곳

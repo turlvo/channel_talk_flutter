@@ -29,7 +29,7 @@ CocoaPods와 SPM은 `channel_talk_flutter/Sources/channel_talk_flutter/`의 동�
 - setPage의 profile 생략은 SDK에 빈 사전으로 전달한다.
 - boot·태그 작업 실패의 bool 반환과 updateUser의 FlutterError 반환 차이가 있다.
 
-podspec과 Package.swift는 모두 ChannelIOSDK 13.3.0, iOS 15.0을 선언한다.
+Package.swift는 ChannelIOSDK 13.4.0, podspec은 13.3.0을 선언한다. 두 경로의 최소 지원 버전은 iOS 15.0이다.
 CocoaPods의 Swift 버전은 5.0, SPM manifest의 Swift tools 버전은 5.9다.
 호스트가 SDK pod를 직접 추가하면 플러그인의 버전과 맞춰야 한다.
 APNs·권한·Capabilities와 호스트 앱의 개인정보 설정은 이 브리지 밖에서 관리한다.
