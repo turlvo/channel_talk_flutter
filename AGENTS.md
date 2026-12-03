@@ -84,7 +84,8 @@ Windows와 Linux 구현은 없다.
     네이티브 성공 상태라도 user가 없으면 `unknown`이다. 웹은 SDK 콜백 성공을 `success`,
     오류를 `unknown`으로 변환하며 호출 예외를 그대로 전달한다.
 12. iOS CocoaPods와 SPM은 같은 Swift 소스와 `PrivacyInfo.xcprivacy`를 공유한다.
-    SDK 버전은 podspec과 Package.swift에 함께 맞춘다. 현재 두 경로 모두 13.3.0이다.
+    SDK 버전 변경 시 podspec과 Package.swift를 함께 확인한다.
+    서명 인증서 갱신 버전은 SPM(13.4.0)에 적용하며 CocoaPods는 13.3.0을 사용한다.
 
 지원하지 않는 웹 메서드는 인터페이스 기본 구현의 `UnimplementedError`를 발생시킨다.
 모든 플랫폼의 실패 방식이 같거나 모든 `true`가 서버 처리 완료를 뜻한다고 가정하지 않는다.

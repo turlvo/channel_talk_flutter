@@ -1,3 +1,7 @@
+## Unreleased
+
+- Update the Swift Package Manager dependency to ChannelIOSDK 13.4.0 for the renewed iOS signing certificate.
+
 ## 4.3.0
 
 - `4.3.0-rc.1`의 기능과 수정 사항을 정식 배포합니다.
